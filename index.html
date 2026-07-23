@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>오목</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <section class="topbar" aria-labelledby="game-title">
+      <div>
+        <h1 id="game-title">오목</h1>
+        <p id="status" class="status" aria-live="polite">흑 차례입니다.</p>
+      </div>
+      <button id="resetButton" type="button">다시 시작</button>
+    </section>
+
+    <section class="board-wrap" aria-label="15x15 오목판">
+      <div id="board" class="board" role="grid" aria-label="오목판"></div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
